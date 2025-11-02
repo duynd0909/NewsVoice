@@ -1,0 +1,33 @@
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# Environment files
+.env
+.env.local
+*.env
+
+# Storage
+storage/
+*.mp3
+*.wav
+
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+
+# Node
+node_modules/
+.next/
+out/
+
+# Database
+*.db
+*.sqlite
+
+# Logs
+*.log
+
